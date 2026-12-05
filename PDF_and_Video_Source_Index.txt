@@ -1,0 +1,110 @@
+TAWF LABS - INSTITUTION BUILDER RESOURCE INDEX
+Prepared 5 December 2026
+
+IMPORTANT: This ZIP contains the custom study-plan PDF, workbook PDF, and source links. It does not contain copies of the external books/standards. The runtime used to prepare this pack could verify official sources but could not retrieve third-party PDF binaries. The links below go to the publishers/standard setters. No external files are disguised as bundled downloads.
+
+OPEN TEXTBOOKS
+
+OpenStax - Entrepreneurship
+https://openstax.org/books/entrepreneurship/pages/preface
+Download: Open the book page, choose the book/download option, then select the PDF format.
+License: CC BY-NC-SA 4.0. Openly licensed for non-commercial reuse with attribution and ShareAlike; commercial reuse requires permission.
+Read: Prioritise Chapters 5 (opportunity and market research), 7 (vision and mission), 8 (marketing), 9 (entrepreneurial finance and accounting), 10 (launching and growth), 11 (business models), 12 (networks), 13 (legal structures) and 14 (resources).
+
+OpenStax - Principles of Finance 2e
+https://openstax.org/books/principles-finance-2e/pages/preface
+Download: Open the book page and select the free PDF format.
+License: CC BY-NC-SA 4.0. Openly licensed for non-commercial reuse with attribution and ShareAlike; commercial reuse requires permission.
+Read: Prioritise Chapters 1-2, 5-6, 7-10, 16-18 and 20. Do not try to read every chapter in sequence; use the chapter questions and calculations.
+
+OFFICIAL STANDARDS AND POLICY DOCUMENTS
+
+IFSB-17 - Core Principles for Islamic Finance Regulation (Banking Segment)
+https://www.fsb.org/2015/04/core-principles-for-islamic-finance-regulation-banking-segment/
+https://www.ifsb.org/download.php?id=4373&lang=English&pg=%2Fpublished.php
+Download: Use the FSB summary page and select View the Standard for the full IFSB-17 PDF; the IFSB FAQ is another official overview.
+Access/reuse: Free public standard download. No open Creative Commons licence identified; retain issuer attribution and check terms before redistribution.
+Read: Use the principles as a map of what a regulated Islamic financial institution must be able to evidence. Focus on governance, Shariah governance, risk management, capital adequacy, operational risk, disclosure and treatment of investment account holders.
+
+IFSB-30 - Revised Guiding Principles on Corporate Governance for IIFS (Banking Segment)
+https://www.ifsb.org/wp-content/uploads/2024/01/IFSB-30-Revised-Guiding-Principles-on-Corporate-Governance-for-IIFS.pdf
+Download: Direct PDF link.
+Access/reuse: Free public standard download. No open Creative Commons licence identified; retain issuer attribution and check terms before redistribution.
+Read: Read the executive framing and governance sections. Extract a draft board/management/Shariah board responsibility map for Tawf product partners.
+
+IFSB-31 - Guiding Principles for Effective Supervision of Shariah Governance
+https://www.ifsb.org/wp-content/uploads/2025/07/IFSB-31-Guiding-Principles-for-Effective-Supervision-of-Shariah-Governance.pdf
+Download: Direct PDF link.
+Access/reuse: Free public standard download. No open Creative Commons licence identified; retain issuer attribution and check terms before redistribution.
+Read: Focus on the roles of Shariah governance organs, approval and implementation of rulings, compliance monitoring, audit, independence and conflicts of interest.
+
+IFSB-1 - Guiding Principles of Risk Management for IIFS
+https://www.ifsb.org/wp-content/uploads/2023/10/ifsb1.pdf
+Download: Direct PDF link.
+Access/reuse: Free public standard download. No open Creative Commons licence identified; retain issuer attribution and check terms before redistribution.
+Read: Use as a foundational taxonomy, not as the latest word on risk. Pair with more recent standards and current local requirements.
+
+BIS/IOSCO - Principles for Financial Market Infrastructures (PFMI)
+https://www.bis.org/pages/principles-financial-market-infrastructures/d101a.pdf
+Download: Direct PDF link.
+Access/reuse: Free public PDF. Copyright remains with BIS/IOSCO; no open licence identified.
+Read: Start with Principles 1-3 (legal basis, governance, comprehensive risk management), then Principles 7-9 (liquidity, settlement finality and money settlements), and Principle 17 (operational risk). Use it as a design lens, not as a claim that Tawf is itself a regulated FMI.
+
+Basel Committee - Core Principles for Effective Banking Supervision
+https://www.bis.org/publications/202404-standards-core-principles-effective-banking-supervision.pdf
+Download: Direct 81-page PDF link.
+Access/reuse: Free public PDF. Copyright remains with BIS; excerpts may be reproduced with source attribution. Check terms before redistribution.
+Read: Read selectively: governance, risk management, capital adequacy, liquidity, operational risk/resilience, outsourcing and disclosure. Keep the distinction between bank obligations and a technology supplier’s obligations clear.
+
+NIST - Cybersecurity Framework 2.0
+https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957258
+Download: Direct 32-page PDF link.
+Access/reuse: NIST publication; check NIST use/attribution guidance for any republication of figures or third-party material.
+Read: Read the Core and use the six functions to build a proportionate security and operational-resilience profile for Tawf. Add an owner, evidence and review cadence for each control.
+
+IMF - Islamic Finance: Opportunities, Challenges, and Policy Options
+https://www.imf.org/en/publications/staff-discussion-notes/issues/2016/12/31/islamic-finance-opportunities-challenges-and-policy-options-42816
+Download: Open the IMF publication page and choose Download PDF.
+Access/reuse: Free public IMF publication. Copyright and reuse terms remain with IMF.
+Read: Use as background context, not as a current regulatory handbook. Read the sections on supervision, safety nets and resolution, then compare with newer IFSB/Basel material.
+
+YOUTUBE LINKS
+
+University of Basel - Center for Innovative Finance YouTube channel
+https://www.youtube.com/@centerforinnovativefinance3039
+University-backed lecture channel for blockchain, cryptoassets, smart contracts and DeFi. Use alongside the two open Crypto Lectures courses.
+
+University of Basel - Bitcoin, Blockchain and Cryptoassets course
+https://cryptolectures.teachable.com/
+Free open-access course with lectures, quizzes and supporting material; use the YouTube channel for video sessions.
+
+University of Basel - Smart Contracts and Decentralized Finance course
+https://cryptolectures.teachable.com/
+University-backed course combining smart-contract platform concepts and DeFi economics/technology.
+
+MIT OpenCourseWare - Most Startups Fail; How to Improve Your Odds
+https://www.youtube.com/watch?v=5gtR7IjtcFE
+MIT 15.393 Nuts and Bolts of New Ventures. Start here for entrepreneurial fundamentals and the full new-venture course context.
+
+Stanford Graduate School of Business - From Startup to Scale-up
+https://www.youtube.com/watch?v=6lIHFgr0xM8
+Useful for the transition from founder-led startup to repeatable organisational systems and leadership.
+
+NIST - The Cybersecurity Framework (CSF) 2.0
+https://www.youtube.com/watch?v=pPPiaGU12Og
+Official NIST explainer of CSF 2.0 and its Govern function.
+
+Standard Chartered - How is Shariah compliance ensured within an Islamic bank?
+https://www.youtube.com/watch?v=AX1LpAkgLeI
+Practitioner explainer on Shariah governance, audit and controls; use as an accessible supplement to IFSB standards.
+
+AIMS - Risk Management in Islamic Banking and Finance
+https://www.youtube.com/watch?v=4MTMIBrvqPw
+Short overview of the six IFSB-1 risk categories; use as orientation, then read the IFSB standard itself.
+
+ADDITIONAL COURSES
+IFSB e-Learning: Risk Management in Islamic Banks - https://ifsb-e.thinkific.com/courses/ifsb-1
+University of Basel Crypto Lectures - https://cryptolectures.teachable.com/
+
+LOCAL REGULATORY NOTE
+This plan is a learning resource, not Indonesian legal, OJK, Bank Indonesia, investment or Shariah advice. Confirm Tawf’s exact business activities and legal perimeter with qualified local counsel and relevant Shariah advisers before designing or launching regulated products.

@@ -1,0 +1,17 @@
+# Third-party PDFs are copyright restricted and are not committed.
+# Use scripts/download_sources.sh to fetch them from official publishers.
+Downloaded_PDFs/
+*.pdf
+
+# Keep the two original custom PDFs that were authored for this pack.
+!Tawf_Institution_Builder_12_Week_Study_Plan.pdf
+!Tawf_Institution_Builder_Workbook.pdf
+
+# System and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+__pycache__/
+.venv/
+venv/
