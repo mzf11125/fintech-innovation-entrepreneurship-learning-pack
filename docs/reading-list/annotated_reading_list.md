@@ -159,9 +159,134 @@ or summary. When a textbook explains a rule, verify the rule in the original.
 - IFSB e Learning, Risk Management in Islamic Banks,
   https://ifsb-e.thinkific.com/courses/ifsb-1
 
-## Expansion status
+## Expanded library by course
 
-The core library above is verified and downloadable. Additional openly licensed
-books and official reports for fintech, innovation, entrepreneurial finance and
-digital finance are being added as their direct PDF links are verified. Only
-official or openly licensed sources will be added.
+All entries below are verified direct PDFs from official or openly licensed
+sources. Full URLs and reuse notes are in `docs/sources.md`. Use the download
+script to fetch them locally.
+
+### ACC 201 and FIN 310, accounting and finance foundations
+
+- OpenStax Principles of Accounting Volume 1, Financial Accounting. The best
+  free source for the accounting cycle and the three statements. Use chapters on
+  financial statements, adjusting entries and the time value appendix.
+- OpenStax Principles of Accounting Volume 2, Managerial Accounting. Use for
+  cost behaviour, budgeting and capital investment decisions.
+- LibreTexts Principles of Financial Management, Andrew Carr. CC BY 4.0. A
+  useful second finance text with a strong fintech and data chapter. Use its
+  chapters on cash flow, WACC and capital budgeting alongside Principles of
+  Finance 2e.
+- LibreTexts Introduction to Investments, Frank Paiano. CC BY-NC-SA 4.0. Use for
+  portfolio construction, bonds, equities and mutual funds in FIN 310.
+- LibreTexts Finance, Banking and Money, Robert Wright. CC BY-NC-SA 3.0. Use for
+  the institutional context in FIN 330.
+- MIT 15.401 Finance Theory I complete lecture notes. Graduate level. Use the
+  combined 367 page PDF or the individual files in the full course folder. This
+  is the rigorous companion to FIN 310. The earlier single fixed income file is
+  only lectures 4 to 6 and is superseded by the complete set.
+- The Fed Explained, Board of Governors. Use for central banking and payments in
+  FIN 330.
+
+### DAT 099, quantitative bridge
+
+- OpenStax Introductory Business Statistics 2e. Probability, inference and
+  regression with business examples.
+- Think Stats, Allen Downey. CC BY-NC-SA 4.0. Exploratory data analysis in Python.
+  Pair every chapter with a notebook.
+- Think Python, Allen Downey. CC BY-NC 3.0. A complete introduction to
+  programming from zero base.
+- MIT 6.041 Probabilistic Systems Analysis lecture slides. Use for a more formal
+  treatment of probability and inference.
+
+### FTE 340 and FIN 330, fintech, payments and market structure
+
+- Fintech and the Future of Finance, World Bank Group 2023. CC BY 3.0 IGO. The
+  flagship synthesis. Use for platform economics, digital money and regulation.
+- Digital Financial Services, World Bank Group 2020. Use for inclusion,
+  business models and country cases.
+- BIS Working Paper 655, The FinTech Opportunity, Thomas Philippon. The theory
+  reading on competition and the political economy of regulation.
+- BIS Papers 117, Fintech and the digital transformation of financial services.
+  Use for big tech, data and network effects.
+- BIS FSI Insights 23, Policy responses to fintech. Use for the cross country
+  regulatory taxonomy.
+- BIS Digitalisation of Finance, Basel Committee 2024. Use for AI, cloud, DLT
+  and open banking from a supervisory perspective.
+- MIT 15.S08 class 5 on blockchain and class 6 on payments. Use as lecture
+  supplements with the written PDFs.
+
+### FTE 350, blockchain and digital assets
+
+- Bitcoin and Cryptocurrency Technologies, Princeton University. A 308 page
+  comprehensive text used in many university courses. Copyright retained but
+  officially free. Use the cryptography, consensus and regulation chapters.
+- NIST IR 8202, Blockchain Technology Overview. Public domain. Use for precise
+  definitions of hashes, signatures and consensus.
+- MIT 15.S12 class 13 on payments. Use for the payment use case.
+- CPMI and Markets Committee, Central Bank Digital currencies, BIS 2018. Use
+  for the wholesale versus general purpose distinction.
+- Federal Reserve, Money and Payments in the Age of Digital Transformation.
+  Use for stablecoin and CBDC policy tradeoffs.
+- FSB global stablecoin recommendations 2020 and FSB cryptoasset recommendations
+  2023. Use for the global regulatory baseline.
+- IOSCO policy recommendations for crypto and digital asset markets. Use for
+  the securities market perspective.
+
+### RSK 330 and CYB 340, risk, resilience and AI
+
+- IFSB 10, Guiding Principles on Shariah Governance Systems. The foundational
+  governance standard that complements IFSB 30 and 31.
+- Basel Committee, Principles for Operational Resilience, 2021. Seven
+  principles on critical operations, ICT, third parties and testing.
+- FSB toolkit for third party risk management and oversight, 2023. Use for
+  outsourcing, cloud and concentration risk.
+- NIST AI Risk Management Framework 1.0. Use Govern, Map, Measure and Manage to
+  structure any AI control design.
+- BIS FSI Insights 63, Regulating AI in the financial sector. Use for how
+  supervisors are implementing AI governance.
+
+### ISL 320, Islamic finance and inclusion
+
+- World Development Report 2022, Finance for an Equitable Recovery. CC BY 3.0
+  IGO. Use for evidence on finance, digital access and resilience.
+- Global Findex Database 2021. CC BY 3.0 IGO. The definitive demand side data on
+  accounts, digital payments and resilience. Use for any market sizing claim.
+- IFSB 10 adds the earlier Shariah governance baseline to the core IFSB set.
+
+### ENT 300, ENT 340 and ENT 410, entrepreneurship and innovation
+
+- Introduction to Business, OpenStax. CC BY 4.0. Use chapter 5 on
+  entrepreneurship and the financing and management chapters as a broad
+  foundation before the specialist entrepreneurship text.
+- Principles of Management, OpenStax. Use chapter 18 on technology and
+  innovation management. It covers technology strategy, external sourcing,
+  research and development, knowledge management and the five Cs of innovation.
+- Entrepreneurship and Innovation Toolkit, Lee Swanson, LibreTexts. CC BY-SA
+  4.0. The best free upper level text here. Use its chapters on opportunity
+  evaluation, business models, strategic entrepreneurship and innovation for
+  ENT 340.
+- MIT 15.431 New Venture Valuation, Antoinette Schoar. Graduate level. Use for
+  the venture capital method, adjusted present value and real options in ENT 410.
+- A Beginner's Guide to Venture Capital, Joseph Hadzima, MIT OCW. Use for fund
+  structure, fees, carry and incentives. Pair with the cap table exercise.
+- NBER working paper 13636, The Effect of Venture Capital on Innovation
+  Strategies. Use as the empirical methods reading in ENT 410.
+- OECD Financing SMEs and Entrepreneurs 2024. Use for comparable debt, equity
+  and venture capital indicators across countries.
+- OECD SME and Entrepreneurship Outlook 2023. Use for business dynamics,
+  innovation and the digital transition, with country profiles.
+- Kauffman Foundation, Enabling Entrepreneurial Ecosystems, Auerswald. Use for
+  ecosystem theory and policy design in ENT 340.
+- World Bank, Growth Entrepreneurship in Developing Countries. CC BY 3.0. Use
+  for the distinction between necessity and opportunity entrepreneurship and
+  for binding constraints in emerging markets.
+- Stanford GSB and World Economic Forum, Entrepreneurial Ecosystems Around the
+  Globe. Use for cross region comparison and the eight ecosystem pillars. Note
+  that reuse requires WEF permission.
+
+### Integrity note
+
+OpenStax has relicensed several current PDFs from CC BY 4.0 to CC BY-NC-SA 4.0.
+Check the specific book page before commercial reuse. Official reports from BIS,
+FSB, IOSCO, IFSB and central banks are free to download but copyright retained.
+Keep issuer attribution and do not republish them in this repository.

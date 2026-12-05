@@ -1,0 +1,98 @@
+# Curated video guide
+
+Videos are a supplement to the readings, not a substitute. Watch with a notebook,
+pause on derivations, and verify any claim against a primary source before using
+it in an assignment. Links are kept here rather than video files, because the
+full lecture sets are large and licensed for streaming. Where MIT offers a
+Creative Commons copy on the Internet Archive, that link is included for
+offline study.
+
+## Full university courses
+
+### MIT 15.401 Finance Theory I, Fall 2008
+
+- Instructor: Andrew W. Lo, MIT Sloan
+- Videos: 20 sessions, roughly 24 hours
+- YouTube playlist: https://www.youtube.com/playlist?list=PLUl4u3cNGP63B2lDhyKOsImI7FjCf6eDW
+- OCW course page: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/
+- Offline copy: https://archive.org/details/MIT15.401F08
+- License: CC BY-NC-SA
+- Use in: ACC 201, FIN 310, FIN 330, ENT 410
+- Why it matters: A graduate level sequence through present value, fixed income,
+  equities, derivatives, portfolio theory, CAPM, capital budgeting and market
+  efficiency. The full lecture note set is in `Downloaded_PDFs/MIT_OCW_Finance_Theory_I_Full/`.
+  Watch session 1 to 3 before FIN 310 week 4, sessions 4 to 7 before the fixed
+  income work, and sessions 13 to 20 before the final model.
+
+### MIT 15.S08 FinTech, Shaping the Financial World, Spring 2020
+
+- Instructor: Gary Gensler, MIT Sloan
+- Videos: 12 classes, roughly 14 hours
+- YouTube playlist: https://www.youtube.com/playlist?list=PLUl4u3cNGP61Q_RVDn6srWbLV_zFnd9n0
+- OCW course page: https://ocw.mit.edu/courses/15-s08-fintech-shaping-the-financial-world-spring-2020
+- Offline copy: https://archive.org/details/MIT15.S08S20
+- License: CC BY-NC-SA
+- Use in: FTE 340, FTE 350, RSK 330
+- Why it matters: A direct match to the fintech core. Classes cover AI and
+  machine learning, open APIs, blockchain, payments, credit, challenger banks,
+  trading, insurance and regulation. Use class 5 and 6 alongside the blockchain
+  and payments modules.
+
+### MIT 15.S12 Blockchain and Money, Fall 2018
+
+- Instructor: Gary Gensler, MIT Sloan
+- Videos: 23 sessions, roughly 13 hours
+- YouTube playlist: https://www.youtube.com/playlist?list=PLUl4u3cNGP63UUkfL0onkxF6MYgVa04Fn
+- OCW course page: https://ocw.mit.edu/courses/15-s12-blockchain-and-money-fall-2018
+- Offline copy: https://archive.org/details/MIT15.S12F18
+- License: CC BY-NC-SA
+- Use in: FTE 350, FIN 330, ENT 410
+- Why it matters: The strongest free sequence on the commercial and policy side
+  of blockchain. Sessions 19 and 20 on primary markets, ICOs and venture capital
+  connect the technology directly to entrepreneurial finance.
+
+## Individual lectures from the original index
+
+| Video | Link | Use in |
+| --- | --- | --- |
+| MIT OpenCourseWare, Most Startups Fail, How to Improve Your Odds | https://www.youtube.com/watch?v=5gtR7IjtcFE | ENT 300 |
+| Stanford GSB, From Startup to Scale up | https://www.youtube.com/watch?v=6lIHFgr0xM8 | ENT 340, ENT 410 |
+| NIST, The Cybersecurity Framework CSF 2.0 | https://www.youtube.com/watch?v=pPPiaGU12Og | CYB 340 |
+| Standard Chartered, How is Shariah compliance ensured within an Islamic bank | https://www.youtube.com/watch?v=AX1LpAkgLeI | ISL 320 |
+| AIMS, Risk Management in Islamic Banking and Finance | https://www.youtube.com/watch?v=4MTMIBrvqPw | RSK 330 |
+
+## Channels and guided courses
+
+- University of Basel Center for Innovative Finance,
+  https://www.youtube.com/@centerforinnovativefinance3039
+  Use alongside the two Crypto Lectures courses for blockchain, cryptoassets,
+  smart contracts and DeFi.
+- University of Basel Bitcoin, Blockchain and Cryptoassets course,
+  https://cryptolectures.teachable.com/
+- University of Basel Smart Contracts and Decentralized Finance course,
+  https://cryptolectures.teachable.com/
+- IFSB e Learning, Risk Management in Islamic Banks, 25 lessons about 85 minutes,
+  https://ifsb-e.thinkific.com/courses/ifsb-1
+
+## Suggested viewing sequence
+
+| Point in program | Watch |
+| --- | --- |
+| Before FIN 310 week 4 | 15.401 sessions 1 to 3 |
+| During FIN 310 | 15.401 sessions 8, 13, 15, 17 |
+| Before FTE 340 | 15.S08 classes 1 to 4 |
+| During FTE 340 | 15.S08 classes 6 to 12 |
+| Before FTE 350 | 15.S12 sessions 1 to 5 |
+| During FTE 350 | 15.S12 sessions 6 to 14, then 21 to 24 |
+| During ENT 300 | MIT startup lecture, then Stanford scale up lecture |
+| During ISL 320 | Standard Chartered Shariah video |
+| During RSK 330 | AIMS risk video and 15.S08 class 9 |
+| During CYB 340 | NIST CSF video |
+
+## Study method for video
+
+1. Read the assigned PDF before watching.
+2. Note the timestamp of any claim you want to reuse.
+3. Pause at every derivation and reproduce it yourself.
+4. After each session, write five bullet points and one question.
+5. Verify any regulatory statement against the standard or regulator page.

@@ -34,6 +34,8 @@ The original written material here is licensed CC BY-NC-SA 4.0. See `LICENSE`.
 │   │   └── fintech_innovation_entrepreneurship_curriculum.md
 │   ├── reading-list/
 │   │   └── annotated_reading_list.md
+│   ├── videos/
+│   │   └── curated_video_guide.md
 │   └── sources.md
 └── scripts/
     └── download_sources.sh
@@ -42,8 +44,8 @@ The original written material here is licensed CC BY-NC-SA 4.0. See `LICENSE`.
 ## Quick start
 
 ```bash
-git clone <repository-url>
-cd <repository-directory>
+git clone https://github.com/mzf11125/tawf-fintech-innovation-entrepreneurship.git
+cd tawf-fintech-innovation-entrepreneurship
 bash scripts/download_sources.sh
 ```
 
@@ -70,10 +72,13 @@ theoretical coursework.
 1. Read `docs/curriculum/fintech_innovation_entrepreneurship_curriculum.md` for
    program outcomes, course syllabi and assessment rules.
 2. Use `docs/reading-list/annotated_reading_list.md` to choose readings by
-   course and level.
-3. Run the download script to get local PDFs from official sources.
-4. Work through the two original PDFs for the founder application layer.
-5. Open `Resource_Links.html` for the original video and course links.
+   course and level. It now includes the expanded open library of books and
+   official reports.
+3. Use `docs/videos/curated_video_guide.md` for full university video courses,
+   including three MIT sequences, mapped to the semester plan.
+4. Run the download script to get local PDFs from official sources.
+5. Work through the two original PDFs for the founder application layer.
+6. Open `Resource_Links.html` for the original video and course links.
 
 ## Contributing
 
