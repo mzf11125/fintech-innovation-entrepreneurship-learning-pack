@@ -99,6 +99,27 @@ sources. They are fetched by `scripts/download_sources.sh` and kept out of git.
 | WorldBank_Growth_Entrepreneurship_Developing_Countries.pdf | World Bank, Olafsen and Cook | https://documents1.worldbank.org/curated/en/587331562049723102/pdf/Growth-Entrepreneurship-in-Developing-Countries-A-Preliminary-Literature-Review.pdf | CC BY 3.0 |
 | Stanford_GSB_Entrepreneurial_Ecosystems.pdf | Stanford GSB and World Economic Forum | https://www.gsb.stanford.edu/sites/default/files/publication/pdfs/nme-entrepreneurship-report-jan-8-2014.pdf | WEF copyright, reuse needs permission |
 
+### Islamic finance standards, reports and books
+
+| Local file | Source | Direct PDF URL | Reuse note |
+| --- | --- | --- | --- |
+| IFSB-7_Capital_Adequacy_Sukuk_Securitisations.pdf | IFSB | https://www.ifsb.org/wp-content/uploads/2023/10/ifsb7.pdf | Copyright retained, free download |
+| IFSB-12_Liquidity_Risk_Management.pdf | IFSB | https://www.ifsb.org/wp-content/uploads/2023/10/IFSB-12-March-2012_En.pdf | Copyright retained, free download |
+| IFSB-14_Takaful_Risk_Management.pdf | IFSB | https://www.ifsb.org/wp-content/uploads/2023/10/2013-12-16_eng_IFSB14-Risk-Management-for-Takaful-Undertakings_Dec-2013.pdf | Copyright retained, free download |
+| IFSB-21_Islamic_Capital_Market_Core_Principles.pdf | IFSB | https://www.ifsb.org/wp-content/uploads/2023/10/IFSB-21-December-2018_En.pdf | Copyright retained, free download |
+| IFSB-23_Capital_Adequacy.pdf | IFSB | https://www.ifsb.org/wp-content/uploads/2023/10/IFSB-23_En.pdf | Copyright retained, free download |
+| IFSB-24_Investor_Protection.pdf | IFSB | https://www.ifsb.org/wp-content/uploads/2023/10/IFSB-24_En.pdf | Copyright retained, free download |
+| IFSB_TN3_Financial_Inclusion.pdf | IFSB | https://www.ifsb.org/wp-content/uploads/2023/10/TN-3_-Technical-Note-on-Financial-Inclusion-and-Islamic-Finance_En.pdf | Copyright retained, free download |
+| IFSB_TN5_Shariah_Compliant_Liquidity_Tools.pdf | IFSB | https://www.ifsb.org/wp-content/uploads/2023/11/Final-TN-5-Technical-Note-on-Shariah-compliant-Liquidity-Management-Tools.pdf | Copyright retained, free download |
+| IFSB_WP19_Digital_Transformation_Islamic_Banking.pdf | IFSB | https://www.ifsb.org/wp-content/uploads/2023/10/WP-19_En.pdf | Copyright retained, free download |
+| IFSB_Stability_Report_2023.pdf | IFSB | https://www.ifsb.org/wp-content/uploads/2023/10/Islamic-Financial-Services-Industry-Stability-Report-2023_En.pdf | Copyright retained, free download |
+| WorldBank_Economic_Development_Islamic_Finance.pdf | World Bank, Iqbal and Mirakhor | https://documents1.worldbank.org/curated/en/798771468050094748/pdf/798910PUB0Econ00Box377374B00PUBLIC0.pdf | CC BY 3.0 |
+| WorldBank_IsDB_Global_Report_Islamic_Finance_2016.pdf | World Bank and IsDB | https://documents1.worldbank.org/curated/en/628081489782181707/pdf/Islamic-finance-a-catalyst-for-shared-prosperity.pdf | CC BY 3.0 IGO |
+| WorldBank_Malaysia_Islamic_Finance_Inclusion.pdf | World Bank | https://documents1.worldbank.org/curated/en/834381601013056532/pdf/Malaysia-Islamic-Finance-and-Financial-Inclusion.pdf | CC BY 3.0 IGO |
+| IRTI_Islamic_Finance_and_Banking_Ch1-4.pdf | IRTI edX, Hassanain | https://courses.edx.org/asset-v1:IRTIx+IFB1x+1T2016+type@asset+block/Islamic_Finance_and_Banking_Chapters_1-4.pdf | Copyright retained, course reader |
+| Handbook_of_Islamic_Finance_ASBU.pdf | ASBU Press, Al-Jarhi et al | https://kutuphane.asbu.edu.tr/sites/idari_birimler/kddb.asbu.edu.tr/files/inline-files/adnan-islami%20finans-41a_1.pdf | University press open PDF, attribute |
+| IsDB_UNDP_Innovations_Islamic_Finance_Case_Studies.pdf | UNDP and IsDB Institute | https://www.isdb.org/sites/default/files/media/documents/2023-12/Case%20Studies%20On%20Innovations%20in%20Islamic%20Finance%2C%20March%202023.pdf | Copyright retained, free download |
+
 ### Finance Theory I correction
 
 The single file `MIT_OCW_Finance_Theory_I_Fixed_Income_Lectures.pdf` contains

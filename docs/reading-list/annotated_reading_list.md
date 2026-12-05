@@ -284,6 +284,38 @@ script to fetch them locally.
   Globe. Use for cross region comparison and the eight ecosystem pillars. Note
   that reuse requires WEF permission.
 
+### Expanded Islamic finance library
+
+- IFSB 7 on capital adequacy for Sukuk, securitisations and real estate
+  investment. Use for the asset backed structures in ISL 320.
+- IFSB 12 on liquidity risk management. Use for the liquidity module in RSK 330.
+- IFSB 14 on Takaful risk management. Use for the insurance segment comparison.
+- IFSB 21, Core Principles for the Islamic Capital Market Segment. Use for
+  capital market supervision and Shariah governance beyond banking.
+- IFSB 23, Revised Capital Adequacy Standard. Use for the current prudential
+  framework, paired with Basel material.
+- IFSB 24 on investor protection in Islamic capital markets. Use for conduct and
+  disclosure.
+- IFSB Technical Note 3 on financial inclusion and Islamic finance. Use for
+  microfinance and inclusion policy.
+- IFSB Technical Note 5 on Shariah compliant liquidity tools. Use for practical
+  liquidity instruments.
+- IFSB Working Paper 19 on digital transformation in Islamic banking. Use for
+  the fintech bridge between ISL 320 and FTE 340.
+- IFSB Stability Report 2023. Use for current industry structure and risk data.
+- Economic Development and Islamic Finance, World Bank, Iqbal and Mirakhor.
+  CC BY 3.0. Use for risk sharing and the development case.
+- Global Report on Islamic Finance 2016, World Bank and IsDB. CC BY 3.0 IGO.
+  Use for Sukuk, Takaful and social finance overview.
+- Malaysia Islamic Finance and Financial Inclusion, World Bank 2020. CC BY 3.0
+  IGO. Use for a concrete national policy case.
+- IRTI Islamic Finance and Banking, chapters 1 to 4. Use as an accessible
+  course reader on contracts and modes of finance.
+- Handbook of Islamic Finance, ASBU Press. Use for product structures and
+  Shariah issues at intermediate level.
+- Innovations in Islamic Finance, UNDP and IsDB Institute case studies. Use for
+  fintech and social finance examples.
+
 ### Integrity note
 
 OpenStax has relicensed several current PDFs from CC BY 4.0 to CC BY-NC-SA 4.0.

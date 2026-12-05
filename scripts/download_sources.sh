@@ -239,5 +239,39 @@ fetch_ua "WorldBank_Growth_Entrepreneurship_Developing_Countries.pdf" \
 fetch_ua "Stanford_GSB_Entrepreneurial_Ecosystems.pdf" \
   "https://www.gsb.stanford.edu/sites/default/files/publication/pdfs/nme-entrepreneurship-report-jan-8-2014.pdf"
 
+# Islamic finance standards, reports and books
+fetch_ua "IFSB-7_Capital_Adequacy_Sukuk_Securitisations.pdf" \
+  "https://www.ifsb.org/wp-content/uploads/2023/10/ifsb7.pdf"
+fetch_ua "IFSB-12_Liquidity_Risk_Management.pdf" \
+  "https://www.ifsb.org/wp-content/uploads/2023/10/IFSB-12-March-2012_En.pdf"
+fetch_ua "IFSB-14_Takaful_Risk_Management.pdf" \
+  "https://www.ifsb.org/wp-content/uploads/2023/10/2013-12-16_eng_IFSB14-Risk-Management-for-Takaful-Undertakings_Dec-2013.pdf"
+fetch_ua "IFSB-21_Islamic_Capital_Market_Core_Principles.pdf" \
+  "https://www.ifsb.org/wp-content/uploads/2023/10/IFSB-21-December-2018_En.pdf"
+fetch_ua "IFSB-23_Capital_Adequacy.pdf" \
+  "https://www.ifsb.org/wp-content/uploads/2023/10/IFSB-23_En.pdf"
+fetch_ua "IFSB-24_Investor_Protection.pdf" \
+  "https://www.ifsb.org/wp-content/uploads/2023/10/IFSB-24_En.pdf"
+fetch_ua "IFSB_TN3_Financial_Inclusion.pdf" \
+  "https://www.ifsb.org/wp-content/uploads/2023/10/TN-3_-Technical-Note-on-Financial-Inclusion-and-Islamic-Finance_En.pdf"
+fetch_ua "IFSB_TN5_Shariah_Compliant_Liquidity_Tools.pdf" \
+  "https://www.ifsb.org/wp-content/uploads/2023/11/Final-TN-5-Technical-Note-on-Shariah-compliant-Liquidity-Management-Tools.pdf"
+fetch_ua "IFSB_WP19_Digital_Transformation_Islamic_Banking.pdf" \
+  "https://www.ifsb.org/wp-content/uploads/2023/10/WP-19_En.pdf"
+fetch_ua "IFSB_Stability_Report_2023.pdf" \
+  "https://www.ifsb.org/wp-content/uploads/2023/10/Islamic-Financial-Services-Industry-Stability-Report-2023_En.pdf"
+fetch_ua "WorldBank_Economic_Development_Islamic_Finance.pdf" \
+  "https://documents1.worldbank.org/curated/en/798771468050094748/pdf/798910PUB0Econ00Box377374B00PUBLIC0.pdf"
+fetch_ua "WorldBank_IsDB_Global_Report_Islamic_Finance_2016.pdf" \
+  "https://documents1.worldbank.org/curated/en/628081489782181707/pdf/Islamic-finance-a-catalyst-for-shared-prosperity.pdf"
+fetch_ua "WorldBank_Malaysia_Islamic_Finance_Inclusion.pdf" \
+  "https://documents1.worldbank.org/curated/en/834381601013056532/pdf/Malaysia-Islamic-Finance-and-Financial-Inclusion.pdf"
+fetch_ua "IRTI_Islamic_Finance_and_Banking_Ch1-4.pdf" \
+  "https://courses.edx.org/asset-v1:IRTIx+IFB1x+1T2016+type@asset+block/Islamic_Finance_and_Banking_Chapters_1-4.pdf"
+fetch_ua "Handbook_of_Islamic_Finance_ASBU.pdf" \
+  "https://kutuphane.asbu.edu.tr/sites/idari_birimler/kddb.asbu.edu.tr/files/inline-files/adnan-islami%20finans-41a_1.pdf"
+fetch_ua "IsDB_UNDP_Innovations_Islamic_Finance_Case_Studies.pdf" \
+  "https://www.isdb.org/sites/default/files/media/documents/2023-12/Case%20Studies%20On%20Innovations%20in%20Islamic%20Finance%2C%20March%202023.pdf"
+
 echo "Done. Files are in $OUT"
 echo "These PDFs are git ignored. Do not commit them."
