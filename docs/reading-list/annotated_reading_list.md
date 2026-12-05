@@ -52,7 +52,7 @@ or summary. When a textbook explains a rule, verify the rule in the original.
   able to evidence. Focus on governance, Shariah governance, risk, capital,
   disclosure, operational risk and treatment of investment account holders.
 - Annotation: This is a supervisory benchmark, not a product manual. Use it to
-  frame questions for counsel, not to claim Tawf is supervised.
+  frame questions for counsel, not to claim the venture is supervised.
 
 ### IFSB 30 Revised Guiding Principles on Corporate Governance for IIFS
 
@@ -90,7 +90,7 @@ or summary. When a textbook explains a rule, verify the rule in the original.
 - Read: principles 1 to 3 on legal basis, governance and comprehensive risk,
   principles 7 to 9 on liquidity, settlement finality and money settlements, and
   principle 17 on operational risk.
-- Annotation: Use as a design lens, not as a claim that Tawf is an FMI.
+- Annotation: Use as a design lens, not as a claim that the venture is an FMI.
 
 ### Basel Committee Core Principles for Effective Banking Supervision
 

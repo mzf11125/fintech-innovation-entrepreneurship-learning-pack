@@ -3,10 +3,6 @@
 Downloaded_PDFs/
 *.pdf
 
-# Keep the two original custom PDFs that were authored for this pack.
-!Tawf_Institution_Builder_12_Week_Study_Plan.pdf
-!Tawf_Institution_Builder_Workbook.pdf
-
 # System and editor noise
 .DS_Store
 Thumbs.db

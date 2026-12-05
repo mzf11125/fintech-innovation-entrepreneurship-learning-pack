@@ -1,21 +1,25 @@
-TAWF LABS - INSTITUTION BUILDER LEARNING PACK
+FINTECH INNOVATION ENTREPRENEURSHIP LEARNING PACK
 
 START HERE:
-1. Open Tawf_Institution_Builder_12_Week_Study_Plan.pdf.
-2. Use Tawf_Institution_Builder_Workbook.pdf to turn each week into Tawf-specific outputs.
-3. Open Resource_Links.html for clickable official PDF, YouTube and course links.
-4. PDF_and_Video_Source_Index.txt contains the same links and licensing notes in plain text.
+1. Open docs/curriculum/fintech_innovation_entrepreneurship_curriculum.md.
+2. Use docs/reading-list/annotated_reading_list.md to choose readings by course.
+3. Use docs/videos/curated_video_guide.md for the mapped university video courses.
+4. Run scripts/download_sources.sh to fetch the local PDF library.
 
 CONTENTS
-- 12-week curriculum: finance, Islamic finance, Shariah governance, institutional risk, payment infrastructure, cybersecurity, blockchain, GTM and a capstone.
-- Workbook templates: regulatory/operational perimeter, risk register, RACI and capstone checklist.
-- Official source links: OpenStax books, IFSB standards, BIS/IOSCO PFMI, Basel Core Principles, NIST CSF and IMF Islamic finance policy note.
-- YouTube links: University of Basel, MIT OpenCourseWare, Stanford GSB, NIST, Standard Chartered and AIMS.
+- 3 semester curriculum: finance, Islamic finance, fintech, blockchain, risk,
+  cybersecurity, innovation, venture finance and a capstone.
+- Course syllabi with learning outcomes, assessment weights and deliverables.
+- Openly licensed textbooks and official standards with verified direct PDFs.
+- Curated university video playlists mapped to the semester plan.
 
 DOWNLOAD LIMITATION
-The external third-party PDF files are not physically included in this archive. I could verify the official source pages and direct PDF URLs, but the file runtime could not retrieve the external binary downloads. The resource index links directly to the official publishers, so you can open/download the originals without relying on unofficial mirrors.
+Third party PDF files are not committed to this public repository. Several are
+copyright restricted. The download script fetches them from official publishers
+and stores them in a git ignored local folder.
 
 LICENSING
-OpenStax Entrepreneurship and Principles of Finance 2e are CC BY-NC-SA 4.0; non-commercial redistribution only, with attribution and ShareAlike. Check with OpenStax before any commercial reuse in Tawf materials. Official IFSB, IMF and BIS materials are free to access but are not automatically open-licensed.
-
-Prepared 5 December 2026.
+OpenStax and LibreTexts titles are openly licensed with attribution conditions.
+Official IFSB, IMF, BIS, OECD and other reports are free to access but are not
+automatically open licensed. Keep source attribution and check each issuer's
+reuse terms.

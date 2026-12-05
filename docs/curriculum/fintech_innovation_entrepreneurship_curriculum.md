@@ -1,6 +1,6 @@
 # FinTech, Innovation and Entrepreneurship
 
-## A college style curriculum with a Tawf institution building track
+## A college style curriculum with an institution building track
 
 ### Status and scope
 
@@ -15,9 +15,9 @@ four courses of three credits, so the full sequence is thirty six credits.
 A non credit four week quantitative bridge is recommended before semester one.
 Plan for twelve to fifteen hours of study per week during each semester.
 
-The original Tawf twelve week plan is retained as the applied lab. It runs
-alongside the theoretical coursework and supplies the venture specific
-artefacts. Every course has at least one assignment that feeds the capstone.
+An applied lab runs alongside the theoretical coursework and supplies venture
+specific artefacts. Every course has at least one assignment that feeds the
+capstone.
 
 ### Program learning outcomes
 
@@ -83,7 +83,7 @@ Analytical memo rubric:
 | Problem framing and scope | 20 |
 | Evidence and source quality | 25 |
 | Method and technical correctness | 25 |
-| Application to Tawf or a real institution | 20 |
+| Application to a real venture or institution | 20 |
 | Communication and structure | 10 |
 
 ---
@@ -138,7 +138,7 @@ Assessments: problem sets 30 percent, statement analysis memo 25 percent,
 midterm 20 percent, final examination 25 percent.
 
 Deliverable. A one page financial glossary and a mock monthly management pack
-for Tawf. This becomes exhibit A of the capstone.
+for the venture. This becomes exhibit A of the capstone.
 
 ### FIN 310 Corporate Finance and Valuation
 
@@ -280,7 +280,7 @@ Islamic banking is implicated.
 Assessments: case briefs 25 percent, journey map 20 percent, regulatory memo
 25 percent, final project 30 percent.
 
-Deliverable. A target role map that states whether Tawf is a supplier, a
+Deliverable. A target role map that states whether the venture is a supplier, a
 technology provider to a regulated entity, or a regulated participant.
 
 ### FTE 350 Blockchain, Smart Contracts and Digital Assets
@@ -309,8 +309,7 @@ annotated list.
 Assessments: problem sets 20 percent, code or protocol review 25 percent, threat
 model 25 percent, final research paper 30 percent.
 
-Deliverable. Architecture decision records and a threat model for Tawf
-components that touch institutional assets or records.
+Deliverable. Architecture decision records and a threat model for components that touch institutional assets or records.
 
 ### ENT 340 Innovation and Technology Strategy
 
@@ -428,7 +427,7 @@ Deliverable. A financing roadmap with dilution table and investor narrative.
 Three credits. Prerequisites all preceding courses.
 
 Description. A sustained research and design project that integrates finance,
-technology, governance, risk and commercial strategy. The output is the Tawf
+technology, governance, risk and commercial strategy. The output is an
 Institutional Blueprint and a public defense.
 
 Learning outcomes:

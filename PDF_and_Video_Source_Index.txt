@@ -1,4 +1,4 @@
-TAWF LABS - INSTITUTION BUILDER RESOURCE INDEX
+FINTECH INNOVATION ENTREPRENEURSHIP RESOURCE INDEX
 Prepared 5 December 2026
 
 IMPORTANT: This ZIP contains the custom study-plan PDF, workbook PDF, and source links. It does not contain copies of the external books/standards. The runtime used to prepare this pack could verify official sources but could not retrieve third-party PDF binaries. The links below go to the publishers/standard setters. No external files are disguised as bundled downloads.
@@ -30,7 +30,7 @@ IFSB-30 - Revised Guiding Principles on Corporate Governance for IIFS (Banking S
 https://www.ifsb.org/wp-content/uploads/2024/01/IFSB-30-Revised-Guiding-Principles-on-Corporate-Governance-for-IIFS.pdf
 Download: Direct PDF link.
 Access/reuse: Free public standard download. No open Creative Commons licence identified; retain issuer attribution and check terms before redistribution.
-Read: Read the executive framing and governance sections. Extract a draft board/management/Shariah board responsibility map for Tawf product partners.
+Read: Read the executive framing and governance sections. Extract a draft board/management/Shariah board responsibility map for product partners.
 
 IFSB-31 - Guiding Principles for Effective Supervision of Shariah Governance
 https://www.ifsb.org/wp-content/uploads/2025/07/IFSB-31-Guiding-Principles-for-Effective-Supervision-of-Shariah-Governance.pdf
@@ -48,7 +48,7 @@ BIS/IOSCO - Principles for Financial Market Infrastructures (PFMI)
 https://www.bis.org/pages/principles-financial-market-infrastructures/d101a.pdf
 Download: Direct PDF link.
 Access/reuse: Free public PDF. Copyright remains with BIS/IOSCO; no open licence identified.
-Read: Start with Principles 1-3 (legal basis, governance, comprehensive risk management), then Principles 7-9 (liquidity, settlement finality and money settlements), and Principle 17 (operational risk). Use it as a design lens, not as a claim that Tawf is itself a regulated FMI.
+Read: Start with Principles 1-3 (legal basis, governance, comprehensive risk management), then Principles 7-9 (liquidity, settlement finality and money settlements), and Principle 17 (operational risk). Use it as a design lens, not as a claim that the venture is a regulated FMI.
 
 Basel Committee - Core Principles for Effective Banking Supervision
 https://www.bis.org/publications/202404-standards-core-principles-effective-banking-supervision.pdf
@@ -60,7 +60,7 @@ NIST - Cybersecurity Framework 2.0
 https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957258
 Download: Direct 32-page PDF link.
 Access/reuse: NIST publication; check NIST use/attribution guidance for any republication of figures or third-party material.
-Read: Read the Core and use the six functions to build a proportionate security and operational-resilience profile for Tawf. Add an owner, evidence and review cadence for each control.
+Read: Read the Core and use the six functions to build a proportionate security and operational-resilience profile for the venture. Add an owner, evidence and review cadence for each control.
 
 IMF - Islamic Finance: Opportunities, Challenges, and Policy Options
 https://www.imf.org/en/publications/staff-discussion-notes/issues/2016/12/31/islamic-finance-opportunities-challenges-and-policy-options-42816
@@ -107,4 +107,4 @@ IFSB e-Learning: Risk Management in Islamic Banks - https://ifsb-e.thinkific.com
 University of Basel Crypto Lectures - https://cryptolectures.teachable.com/
 
 LOCAL REGULATORY NOTE
-This plan is a learning resource, not Indonesian legal, OJK, Bank Indonesia, investment or Shariah advice. Confirm Tawf’s exact business activities and legal perimeter with qualified local counsel and relevant Shariah advisers before designing or launching regulated products.
+This plan is a learning resource, not Indonesian legal, OJK, Bank Indonesia, investment or Shariah advice. Confirm the exact business activities and legal perimeter with qualified local counsel and relevant Shariah advisers before designing or launching regulated products.

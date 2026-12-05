@@ -39,5 +39,5 @@ exists. Small link fixes may go straight to a pull request.
 ## Scope
 
 This is a self study curriculum, not an accredited degree. Do not present it as
-formal qualification, legal advice or Shariah advice. Questions about Tawf's
-exact regulatory perimeter belong with qualified practitioners.
+formal qualification, legal advice or Shariah advice. Questions about a
+venture's exact regulatory perimeter belong with qualified practitioners.
