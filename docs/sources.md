@@ -120,6 +120,63 @@ sources. They are fetched by `scripts/download_sources.sh` and kept out of git.
 | Handbook_of_Islamic_Finance_ASBU.pdf | ASBU Press, Al-Jarhi et al | https://kutuphane.asbu.edu.tr/sites/idari_birimler/kddb.asbu.edu.tr/files/inline-files/adnan-islami%20finans-41a_1.pdf | University press open PDF, attribute |
 | IsDB_UNDP_Innovations_Islamic_Finance_Case_Studies.pdf | UNDP and IsDB Institute | https://www.isdb.org/sites/default/files/media/documents/2023-12/Case%20Studies%20On%20Innovations%20in%20Islamic%20Finance%2C%20March%202023.pdf | Copyright retained, free download |
 
+### University of Birmingham MSc Financial Technology readings
+
+| Local file | Source | Direct PDF URL | Reuse note |
+| --- | --- | --- | --- |
+| Bham_AI_Corporate_Digital_Responsibility.pdf | University of Birmingham, Elliott et al | https://pure-oai.bham.ac.uk/ws/portalfiles/portal/185575597/s12115_021_00594_8.pdf | CC BY 4.0 |
+| Bham_Social_Licence_FinTech.pdf | University of Birmingham, Aitken et al | https://pure-oai.bham.ac.uk/ws/portalfiles/portal/323287305/AitkenM2020Establishing.pdf | CC BY 4.0 |
+| Bham_Blockchain_Factors.pdf | University of Birmingham, Sakkas and Urquhart | https://pure-oai.bham.ac.uk/ws/portalfiles/portal/235162458/SakkasA2024Blockchain.pdf | CC BY 4.0 |
+| Bham_Cryptocurrency_Research_Directions.pdf | University of Birmingham, Urquhart and Yarovaya | https://pure-oai.bham.ac.uk/ws/portalfiles/portal/235231178/UrquhartA2023Cryptocurrency.pdf | CC BY 4.0 |
+| Bham_Bitcoin_Research_Frontiers.pdf | University of Birmingham, Elliott and Urquhart | https://pure-oai.bham.ac.uk/ws/portalfiles/portal/292050713/Bitcoin_research_What_are_the_new_frontiers_PURE.pdf | CC BY 4.0 |
+| Bham_Business_School_Module_Handbook.pdf | University of Birmingham | https://www.birmingham.ac.uk/Documents/international/study-abroad/2019-20-Module-Handbook-Business-School-Exchange-Students.pdf | Official publication, attribute |
+
+### University of Warwick MSc Financial Technology descriptors and readings
+
+All descriptor PDFs are official University of Warwick publications with no
+open reuse licence stated. Use with attribution. The WRAP papers carry the
+licences noted below.
+
+| Local file | Direct PDF URL | Reuse note |
+| --- | --- | --- |
+| Warwick_IB99W_Blockchain_DLT.pdf | https://courses.warwick.ac.uk/modules/2026/IB99W-15.pdf | Official descriptor, attribute |
+| Warwick_IB9HG_Cybersecurity_Business.pdf | https://courses.warwick.ac.uk/modules/2026/IB9HG-15.pdf | Official descriptor, attribute |
+| Warwick_IB99X_FinTech_Consumer_Financial_Services.pdf | https://courses.warwick.ac.uk/modules/2026/IB99X-15.pdf | Official descriptor, attribute |
+| Warwick_IB9YW_Digital_Currencies_DeFi.pdf | https://courses.warwick.ac.uk/modules/2026/IB9YW-15.pdf | Official descriptor, attribute |
+| Warwick_IB9MX_Foundations_Finance.pdf | https://courses.warwick.ac.uk/modules/2026/IB9MX-15.pdf | Official descriptor, attribute |
+| Warwick_IB9AU_Generative_AI.pdf | https://courses.warwick.ac.uk/modules/2026/IB9AU-15.pdf | Official descriptor, attribute |
+| Warwick_IB99Z_Programming_Big_Data.pdf | https://courses.warwick.ac.uk/modules/2026/IB99Z-15.pdf | Official descriptor, attribute |
+| Warwick_IB9TF_Agentic_AI_Finance.pdf | https://courses.warwick.ac.uk/modules/2026/IB9TF-15.pdf | Official descriptor, attribute |
+| Warwick_IB9CD_Algorithmic_Trading.pdf | https://courses.warwick.ac.uk/modules/2026/IB9CD-15.pdf | Official descriptor, attribute |
+| Warwick_IB9MJ_Financial_Analytics.pdf | https://courses.warwick.ac.uk/modules/2026/IB9MJ-15.pdf | Official descriptor, attribute |
+| Warwick_IB9HI_Case_Studies_Data_Science.pdf | https://courses.warwick.ac.uk/modules/2026/IB9HI-15.pdf | Official descriptor, attribute |
+| Warwick_IB9LG_Creating_AI_Startups.pdf | https://courses.warwick.ac.uk/modules/2026/IB9LG-15.pdf | Official descriptor, attribute |
+| Warwick_IB9ZE_Digital_Business_Services.pdf | https://courses.warwick.ac.uk/modules/2026/IB9ZE-15.pdf | Official descriptor, attribute |
+| Warwick_IB9AV_Digital_Finance_Blockchain.pdf | https://courses.warwick.ac.uk/modules/2026/IB9AV-15.pdf | Official descriptor, attribute |
+| Warwick_IB9CV_AI_Innovation_Hackathon.pdf | https://courses.warwick.ac.uk/modules/2026/IB9CV-15.pdf | Official descriptor, attribute |
+| Warwick_Postgraduate_Prospectus_2027.pdf | https://warwick.ac.uk/study/postgraduate/university-of-warwick-postgraduate-prospectus-2027.pdf | Official prospectus, attribute |
+| Warwick_WRAP_Stablecoins_Peg_Stability.pdf | https://wrap.warwick.ac.uk/id/eprint/173269/1/WRAP-What-keeps-stablecoins-stable-23.pdf | CC BY 4.0 |
+| Warwick_WRAP_DeFi_Interest_Rate_Rules.pdf | https://wrap.warwick.ac.uk/id/eprint/181754/1/WRAP-interest-rate-rules-decentralized-finance-evidence-from-compound-2023.pdf | CC BY 4.0 |
+| Warwick_WRAP_Blockchain_Currency_Markets.pdf | https://wrap.warwick.ac.uk/id/eprint/199912/1/WRAP-blockchain-currency-markets-2026.pdf | Accepted version, CC BY 4.0 on WRAP |
+| Warwick_WRAP_DEX_Liquidity_Concentration.pdf | https://wrap.warwick.ac.uk/id/eprint/186143/1/WRAP-blockchain-scaling-liquidity-concentration-decentralized-exchanges-2024.pdf | Bronze OA, personal study with citation |
+| Warwick_WRAP_Generative_AI_Editorial.pdf | https://wrap.warwick.ac.uk/id/eprint/194801/2/WRAP-Inventing-machines-generative-AI-evolving-landscape-IS-research-25.pdf | Bronze OA, attribute INFORMS |
+| Warwick_WRAP_Governing_Synthetic_Data_Finance.pdf | https://wrap.warwick.ac.uk/id/eprint/194157/1/governing-synthetic-data-in-the-financial-sector%20%281%29.pdf | CC BY 4.0 |
+
+### University College London MSc Financial Technology material
+
+| Local file | Direct PDF URL | Reuse note |
+| --- | --- | --- |
+| UCL_MSc_Financial_Computing_Programme_Spec_2008.pdf | http://www0.cs.ucl.ac.uk/documents/msc_fc_progspec08.pdf | Official predecessor programme, attribute |
+| UCL_CBT_Blockchain_Lecture_Aste.pdf | https://www.systemicrisk.ac.uk/sites/default/files/images/Tomaso%20Aste%20ok.pdf | Public academic slides, attribute UCL CBT |
+| UCL_CBT_Regulation_and_Technology_Aste.pdf | https://www.systemicrisk.ac.uk/sites/default/files/images/9.ASTE_Tomaso_BlockChainRegulationLondonLSE19.pdf | Public academic slides, attribute UCL CBT |
+| UCL_Discovery_UBRI_Blockchain_Education.pdf | https://discovery.ucl.ac.uk/id/eprint/10162422/1/ieee-potential-ubri.pdf | Green OA, IEEE terms apply |
+| UCL_Blockchain_Rules_Prospectus.pdf | https://academy.difc.ae/application/files/6416/6565/5937/UCL_Blockchain_Rules_Online_Prospectus_DIFC_v2021.pdf | Official partner document, attribute |
+
+The FCA open day slides and five UCL Laws blockchain workshop slide decks are
+hosted on `ucl.ac.uk` but return a Cloudflare challenge to automated clients.
+They are listed as links in `docs/msc_fintech_programmes.md` and were not
+downloaded.
+
 ### Finance Theory I correction
 
 The single file `MIT_OCW_Finance_Theory_I_Fixed_Income_Lectures.pdf` contains

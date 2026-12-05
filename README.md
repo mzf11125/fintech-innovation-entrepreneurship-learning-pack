@@ -34,6 +34,9 @@ The original written material here is licensed CC BY-NC-SA 4.0. See `LICENSE`.
 │   │   └── annotated_reading_list.md
 │   ├── videos/
 │   │   └── curated_video_guide.md
+│   ├── courses/
+│   │   └── complete_course_packages.md
+│   ├── msc_fintech_programmes.md
 │   └── sources.md
 └── scripts/
     └── download_sources.sh
@@ -75,8 +78,12 @@ coursework.
    official reports.
 3. Use `docs/videos/curated_video_guide.md` for full university video courses,
    including three MIT sequences, mapped to the semester plan.
-4. Run the download script to get local PDFs from official sources.
-5. Open `Resource_Links.html` for the original clickable resource links.
+4. Use `docs/msc_fintech_programmes.md` to compare the MSc FinTech curricula at
+   Warwick, UCL and Birmingham, with open substitutes for each module.
+5. Use `docs/courses/complete_course_packages.md` for full university course
+   packages that have been merged into single PDFs.
+6. Run the download scripts to get local PDFs from official sources.
+7. Open `Resource_Links.html` for the original clickable resource links.
 
 ## Contributing
 

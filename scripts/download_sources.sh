@@ -273,5 +273,66 @@ fetch_ua "Handbook_of_Islamic_Finance_ASBU.pdf" \
 fetch_ua "IsDB_UNDP_Innovations_Islamic_Finance_Case_Studies.pdf" \
   "https://www.isdb.org/sites/default/files/media/documents/2023-12/Case%20Studies%20On%20Innovations%20in%20Islamic%20Finance%2C%20March%202023.pdf"
 
+# University of Birmingham MSc FinTech open readings
+fetch_ua "Bham_AI_Corporate_Digital_Responsibility.pdf" \
+  "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/185575597/s12115_021_00594_8.pdf"
+fetch_ua "Bham_Social_Licence_FinTech.pdf" \
+  "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/323287305/AitkenM2020Establishing.pdf"
+fetch_ua "Bham_Blockchain_Factors.pdf" \
+  "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/235162458/SakkasA2024Blockchain.pdf"
+fetch_ua "Bham_Cryptocurrency_Research_Directions.pdf" \
+  "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/235231178/UrquhartA2023Cryptocurrency.pdf"
+fetch_ua "Bham_Bitcoin_Research_Frontiers.pdf" \
+  "https://pure-oai.bham.ac.uk/ws/portalfiles/portal/292050713/Bitcoin_research_What_are_the_new_frontiers_PURE.pdf"
+fetch_ua "Bham_Business_School_Module_Handbook.pdf" \
+  "https://www.birmingham.ac.uk/Documents/international/study-abroad/2019-20-Module-Handbook-Business-School-Exchange-Students.pdf"
+
+# University of Warwick MSc Financial Technology descriptors and readings
+for spec in \
+  "Warwick_IB99W_Blockchain_DLT|IB99W-15.pdf" \
+  "Warwick_IB9HG_Cybersecurity_Business|IB9HG-15.pdf" \
+  "Warwick_IB99X_FinTech_Consumer_Financial_Services|IB99X-15.pdf" \
+  "Warwick_IB9YW_Digital_Currencies_DeFi|IB9YW-15.pdf" \
+  "Warwick_IB9MX_Foundations_Finance|IB9MX-15.pdf" \
+  "Warwick_IB9AU_Generative_AI|IB9AU-15.pdf" \
+  "Warwick_IB99Z_Programming_Big_Data|IB99Z-15.pdf" \
+  "Warwick_IB9TF_Agentic_AI_Finance|IB9TF-15.pdf" \
+  "Warwick_IB9CD_Algorithmic_Trading|IB9CD-15.pdf" \
+  "Warwick_IB9MJ_Financial_Analytics|IB9MJ-15.pdf" \
+  "Warwick_IB9HI_Case_Studies_Data_Science|IB9HI-15.pdf" \
+  "Warwick_IB9LG_Creating_AI_Startups|IB9LG-15.pdf" \
+  "Warwick_IB9ZE_Digital_Business_Services|IB9ZE-15.pdf" \
+  "Warwick_IB9AV_Digital_Finance_Blockchain|IB9AV-15.pdf" \
+  "Warwick_IB9CV_AI_Innovation_Hackathon|IB9CV-15.pdf"; do
+  name="${spec%%|*}"; file="${spec#*|}"
+  fetch_ua "${name}.pdf" "https://courses.warwick.ac.uk/modules/2026/$file"
+done
+fetch_ua "Warwick_Postgraduate_Prospectus_2027.pdf" \
+  "https://warwick.ac.uk/study/postgraduate/university-of-warwick-postgraduate-prospectus-2027.pdf"
+fetch_ua "Warwick_WRAP_Stablecoins_Peg_Stability.pdf" \
+  "https://wrap.warwick.ac.uk/id/eprint/173269/1/WRAP-What-keeps-stablecoins-stable-23.pdf"
+fetch_ua "Warwick_WRAP_DeFi_Interest_Rate_Rules.pdf" \
+  "https://wrap.warwick.ac.uk/id/eprint/181754/1/WRAP-interest-rate-rules-decentralized-finance-evidence-from-compound-2023.pdf"
+fetch_ua "Warwick_WRAP_Blockchain_Currency_Markets.pdf" \
+  "https://wrap.warwick.ac.uk/id/eprint/199912/1/WRAP-blockchain-currency-markets-2026.pdf"
+fetch_ua "Warwick_WRAP_DEX_Liquidity_Concentration.pdf" \
+  "https://wrap.warwick.ac.uk/id/eprint/186143/1/WRAP-blockchain-scaling-liquidity-concentration-decentralized-exchanges-2024.pdf"
+fetch_ua "Warwick_WRAP_Generative_AI_Editorial.pdf" \
+  "https://wrap.warwick.ac.uk/id/eprint/194801/2/WRAP-Inventing-machines-generative-AI-evolving-landscape-IS-research-25.pdf"
+fetch_ua "Warwick_WRAP_Governing_Synthetic_Data_Finance.pdf" \
+  "https://wrap.warwick.ac.uk/id/eprint/194157/1/governing-synthetic-data-in-the-financial-sector%20%281%29.pdf"
+
+# University College London MSc Financial Technology material
+fetch_ua "UCL_MSc_Financial_Computing_Programme_Spec_2008.pdf" \
+  "http://www0.cs.ucl.ac.uk/documents/msc_fc_progspec08.pdf"
+fetch_ua "UCL_CBT_Blockchain_Lecture_Aste.pdf" \
+  "https://www.systemicrisk.ac.uk/sites/default/files/images/Tomaso%20Aste%20ok.pdf"
+fetch_ua "UCL_CBT_Regulation_and_Technology_Aste.pdf" \
+  "https://www.systemicrisk.ac.uk/sites/default/files/images/9.ASTE_Tomaso_BlockChainRegulationLondonLSE19.pdf"
+fetch_ua "UCL_Discovery_UBRI_Blockchain_Education.pdf" \
+  "https://discovery.ucl.ac.uk/id/eprint/10162422/1/ieee-potential-ubri.pdf"
+fetch_ua "UCL_Blockchain_Rules_Prospectus.pdf" \
+  "https://academy.difc.ae/application/files/6416/6565/5937/UCL_Blockchain_Rules_Online_Prospectus_DIFC_v2021.pdf"
+
 echo "Done. Files are in $OUT"
 echo "These PDFs are git ignored. Do not commit them."
