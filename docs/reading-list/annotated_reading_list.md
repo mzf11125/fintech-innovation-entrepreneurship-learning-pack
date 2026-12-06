@@ -332,6 +332,39 @@ script to fetch them locally.
 - Innovations in Islamic Finance, UNDP and IsDB Institute case studies. Use for
   fintech and social finance examples.
 
+### Founder finance and investor readiness
+
+These are the open substitutes for the recommended Wiley title and the core
+readings for the investor gate in the founder focused curriculum.
+
+- Beginner's Guide to Financial Projections Workbook, University of Wisconsin
+  SBDC. Use for the first pass at a P&L, cash flow, balance sheet and sources and
+  uses in FIN 310 and the founder lab.
+- The Founder's Guide to Financial Modeling, Dave Lishego, Carnegie Mellon.
+  Use for the investor facing model build and the projection chapter of ENT 410.
+- Early Stage Capital, Term Sheets 101, MIT 15.391. Use for term sheet language,
+  cap table effects and negotiation posture.
+- Capitalization Tables: Who Owns What and How Much, Boston University. Use for
+  dilution, option pools and anti dilution with worked examples.
+- How Do Venture Capitalists Make Decisions, NBER 22587. Use for evidence on how
+  investors value, structure and select deals.
+- Venture Capital Contracts, NBER 26115. Advanced. Use for the terms that drive
+  dilution and value splits.
+- Squaring Venture Capital Valuations with Reality, NBER 23895. Advanced. Use
+  for the gap between headline valuation and security level fair value.
+- Venture Capital's Role in Financing Innovation, NBER 27492. Use for the
+  balanced view of the VC system before deciding to raise.
+- Changing Capital, Emerging Trends in Entrepreneurial Finance, Kauffman. Use for
+  the angel, crowdfunding and VC landscape.
+- Access to Capital for Entrepreneurs, Kauffman 2023. Use for where startup
+  capital actually comes from and the barriers founders face.
+- Pitch Deck Best Practices, UC Irvine Merage. Use for the twelve slide deck,
+  including the financial and cap table slides in the investor gate.
+- Creating Your Own Angel Investor Group, World Bank infoDev. CC BY 3.0 IGO.
+  Use for angel mechanics, term sheet templates and due diligence templates.
+- Small Business Resource Guide 2026 to 2027, U.S. SBA. Use for business
+  planning basics, funding requests and five year projections.
+
 ### Integrity note
 
 OpenStax has relicensed several current PDFs from CC BY 4.0 to CC BY-NC-SA 4.0.

@@ -458,7 +458,10 @@ commercial text is Disciplined Entrepreneurship: Finance for Founders by Bill Au
 and Marius Ursache, Wiley 2026, for founder financial literacy, financial models,
 projections and investor readiness. It is not included in this repository because
 it is not openly licensed. Three free chapters are available by email signup from
-the d-eship site. See the annotated reading list for open substitutes.
+the d-eship site. See the annotated reading list for open substitutes. A video
+companion of MIT 15.393 sessions, Stanford eCorner lectures, Y Combinator cap
+table and SAFE explanations, Carta Cap Table 101 and a16z term sheet sessions
+is listed in `docs/videos/curated_video_guide.md`.
 
 Assessments: cap table exercise 25 percent, term sheet analysis 25 percent,
 fundraising plan 20 percent, final defense 30 percent.

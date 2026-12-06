@@ -334,5 +334,33 @@ fetch_ua "UCL_Discovery_UBRI_Blockchain_Education.pdf" \
 fetch_ua "UCL_Blockchain_Rules_Prospectus.pdf" \
   "https://academy.difc.ae/application/files/6416/6565/5937/UCL_Blockchain_Rules_Online_Prospectus_DIFC_v2021.pdf"
 
+# Founder finance and investor readiness
+fetch_ua "UW_Beginners_Financial_Projections_Workbook.pdf" \
+  "https://projections.sbdc.wisc.edu/wordpress/wp-content/uploads/2023/09/Beginners-Guide-to-Financial-Projections-Workbook-FINAL.pdf"
+fetch_ua "CMU_Founders_Guide_Financial_Modeling.pdf" \
+  "https://www.cmu.edu/swartz-center-for-entrepreneurship/assets/Olympus%20pdfs/founders-guide-to-financial-modeling-dave-lishego"
+fetch_ua "MIT_Early_Stage_Capital_Term_Sheets_101.pdf" \
+  "https://ocw.mit.edu/courses/15-391-early-stage-capital-fall-2010/bdf01e1a1e44145d6365f232557b0e34_MIT15_391F10_lec02.pdf"
+fetch_ua "BU_Capitalization_Tables_Tutorial.pdf" \
+  "https://www.bu.edu/industry/files/2020/03/Capitalization-Table-tutorial.pdf"
+fetch_ua "NBER_How_VCs_Make_Decisions.pdf" \
+  "https://www.nber.org/system/files/working_papers/w22587/w22587.pdf"
+fetch_ua "NBER_Venture_Capital_Contracts.pdf" \
+  "https://www.nber.org/system/files/working_papers/w26115/w26115.pdf"
+fetch_ua "NBER_Squaring_VC_Valuations_Reality.pdf" \
+  "https://www.nber.org/system/files/working_papers/w23895/w23895.pdf"
+fetch_ua "NBER_VC_Role_Financing_Innovation.pdf" \
+  "https://www.nber.org/system/files/working_papers/w27492/w27492.pdf"
+fetch_ua "Kauffman_Changing_Capital_Entrepreneurial_Finance.pdf" \
+  "https://www.kauffman.org/wp-content/uploads/2019/12/Emerging_Trends_in_Entrepreneurial_Finance.pdf"
+fetch_ua "Kauffman_Access_to_Capital_2023.pdf" \
+  "https://www.kauffman.org/wp-content/uploads/2023/06/Access-to-Capital-for-Entrepreneurs-Report-2-June-2023.pdf"
+fetch_ua "UCI_Pitch_Deck_Best_Practices.pdf" \
+  "https://merage.uci.edu/_files/documents/Pitch-Deck-Best-Practices-041722.pdf"
+fetch_ua "WorldBank_Angel_Investor_Group_Guide.pdf" \
+  "https://documents1.worldbank.org/curated/en/568451468124464098/pdf/930370WP0Box380ups0guidbook0final00.pdf"
+fetch_ua "SBA_Small_Business_Resource_Guide_2026_2027.pdf" \
+  "https://legacy.sba.gov/sites/default/files/2026-06/SBA%20Small%20Business%20Resource%20Guide%202026-2027.pdf"
+
 echo "Done. Files are in $OUT"
 echo "These PDFs are git ignored. Do not commit them."

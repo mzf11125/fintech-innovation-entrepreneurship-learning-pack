@@ -177,6 +177,24 @@ hosted on `ucl.ac.uk` but return a Cloudflare challenge to automated clients.
 They are listed as links in `docs/msc_fintech_programmes.md` and were not
 downloaded.
 
+### Founder finance and investor readiness
+
+| Local file | Source | Direct PDF URL | Reuse note |
+| --- | --- | --- | --- |
+| UW_Beginners_Financial_Projections_Workbook.pdf | University of Wisconsin SBDC | https://projections.sbdc.wisc.edu/wordpress/wp-content/uploads/2023/09/Beginners-Guide-to-Financial-Projections-Workbook-FINAL.pdf | Free official educational workbook |
+| CMU_Founders_Guide_Financial_Modeling.pdf | Carnegie Mellon, Dave Lishego | https://www.cmu.edu/swartz-center-for-entrepreneurship/assets/Olympus%20pdfs/founders-guide-to-financial-modeling-dave-lishego | Copyright retained, free university hosted copy |
+| MIT_Early_Stage_Capital_Term_Sheets_101.pdf | MIT OCW, Shari Loessberg | https://ocw.mit.edu/courses/15-391-early-stage-capital-fall-2010/bdf01e1a1e44145d6365f232557b0e34_MIT15_391F10_lec02.pdf | CC BY-NC-SA 4.0 |
+| BU_Capitalization_Tables_Tutorial.pdf | Boston University, Rana Gupta | https://www.bu.edu/industry/files/2020/03/Capitalization-Table-tutorial.pdf | Free teaching tutorial, attribute |
+| NBER_How_VCs_Make_Decisions.pdf | NBER, Gompers et al | https://www.nber.org/system/files/working_papers/w22587/w22587.pdf | Copyright authors, short quotes with credit |
+| NBER_Venture_Capital_Contracts.pdf | NBER, Ewens et al | https://www.nber.org/system/files/working_papers/w26115/w26115.pdf | Copyright authors, short quotes with credit |
+| NBER_Squaring_VC_Valuations_Reality.pdf | NBER, Gornall and Strebulaev | https://www.nber.org/system/files/working_papers/w23895/w23895.pdf | Copyright authors, short quotes with credit |
+| NBER_VC_Role_Financing_Innovation.pdf | NBER, Lerner and Nanda | https://www.nber.org/system/files/working_papers/w27492/w27492.pdf | Copyright authors, short quotes with credit |
+| Kauffman_Changing_Capital_Entrepreneurial_Finance.pdf | Kauffman Foundation | https://www.kauffman.org/wp-content/uploads/2019/12/Emerging_Trends_in_Entrepreneurial_Finance.pdf | Copyright retained, free report |
+| Kauffman_Access_to_Capital_2023.pdf | Kauffman Foundation | https://www.kauffman.org/wp-content/uploads/2023/06/Access-to-Capital-for-Entrepreneurs-Report-2-June-2023.pdf | Copyright retained, free report |
+| UCI_Pitch_Deck_Best_Practices.pdf | UC Irvine Merage School, Dan Jenkins | https://merage.uci.edu/_files/documents/Pitch-Deck-Best-Practices-041722.pdf | Copyright retained, free university guide |
+| WorldBank_Angel_Investor_Group_Guide.pdf | World Bank infoDev | https://documents1.worldbank.org/curated/en/568451468124464098/pdf/930370WP0Box380ups0guidbook0final00.pdf | CC BY 3.0 IGO |
+| SBA_Small_Business_Resource_Guide_2026_2027.pdf | U.S. Small Business Administration | https://legacy.sba.gov/sites/default/files/2026-06/SBA%20Small%20Business%20Resource%20Guide%202026-2027.pdf | US government work, free |
+
 ### Finance Theory I correction
 
 The single file `MIT_OCW_Finance_Theory_I_Fixed_Income_Lectures.pdf` contains

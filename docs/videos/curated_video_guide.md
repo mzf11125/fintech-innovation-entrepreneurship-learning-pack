@@ -65,6 +65,34 @@ offline study.
   `Downloaded_PDFs/OCW_15-393-nuts-and-bolts-of-new-ventures-january-iap-2025/`,
   with a merged 376 page lecture note PDF. Use the playlist with that package.
 
+### Founder finance and investor readiness videos
+
+All of these are free to view on official university, Y Combinator, Carta or a16z
+channels. They are the video companion to the founder finance readings and the
+investor gate in ENT 410.
+
+| Video | Publisher and speaker | Link | Length | Use in |
+| --- | --- | --- | --- | --- |
+| Session 5 Part 2, Financial Projections | MIT OCW 15.393, Steve Derezinski | https://ocw.mit.edu/courses/15-393-nuts-and-bolts-of-new-ventures-january-iap-2025/resources/ocw_15393_session5-part2_mp4/ | 80:52 | FIN 310, founder lab |
+| Session 2 Part 2, How Are You Going to Make Money | MIT OCW 15.393 | https://ocw.mit.edu/courses/15-393-nuts-and-bolts-of-new-ventures-january-iap-2025/resources/ocw_15393_session2-part2_mp4/ | 63:00 | FIN 310, ENT 300 |
+| Session 4 Part 1, Presenting Your Venture | MIT OCW 15.393 | https://ocw.mit.edu/courses/15-393-nuts-and-bolts-of-new-ventures-january-iap-2025/resources/ocw_15393_session4-part1_mp4/ | 82:10 | founder lab |
+| Session 4 Part 2, Negotiation Skills | MIT OCW 15.393 | https://ocw.mit.edu/courses/15-393-nuts-and-bolts-of-new-ventures-january-iap-2025/resources/ocw_15393_session4-part2_mp4/ | 63:57 | ENT 410 |
+| Startup Mechanics | Stanford CS183F, Kirsty Nathoo, Y Combinator | https://www.youtube.com/watch?v=2_IpVq6vKR0 | 58:27 | ENT 410, founder lab |
+| Cap Table 101 Video Course | Carta Classroom | https://carta.com/learn/cap-table-101/ | 13 videos, 1h 21m | ENT 410 |
+| Understanding Early Valuations | Stanford eCorner, Dana Mead | https://stvp.stanford.edu/clips/understanding-early-valuations | 2:35 | FIN 310, ENT 410 |
+| Understanding Venture Capital, entire talk | Stanford eCorner, Dana Mead | https://stvp.stanford.edu/av/understanding-venture-capital-entire-talk | 59:38 | ENT 410 |
+| Class Takeaways, Angel and Venture Capital Financing | Stanford GSB, Ilya Strebulaev | https://www.youtube.com/watch?v=Rpa8FfUTaN8 | 5:48 | ENT 410 |
+| How to Raise Money | Y Combinator, Andreessen, Conway, Conrad | https://www.youtube.com/watch?v=0JBOSmRo8js | 50:22 | ENT 410 |
+| Understanding SAFEs and Priced Equity Rounds | Y Combinator, Kirsty Nathoo | https://www.youtube.com/watch?v=Dk6JNTDec9I | 45:03 | ENT 410 |
+| Understanding Investor Terms and Incentives | Y Combinator, Caldwell and Seibel | https://www.youtube.com/watch?v=wnyI7ZM_Mrk | 9:38 | ENT 410 |
+| The Economics of Term Sheets | a16z, Scott Kupor | https://www.youtube.com/watch?v=fH3GuqXagXM | 21:33 | ENT 410 |
+| How to Raise Money from a Venture Investor | a16z, Kupor and Chen | https://www.youtube.com/watch?v=YyYwg-f46PY | 33:04 | ENT 410, founder lab |
+
+Why these are rigorous: the MIT sessions come with notes and transcripts, the
+YC speakers work through explicit cap table arithmetic, the Stanford talks come
+with transcripts for close study, and the a16z sessions define the economic
+clauses that drive founder outcomes. None is a motivational clip.
+
 ## Individual lectures from the original index
 
 | Video | Link | Use in |
