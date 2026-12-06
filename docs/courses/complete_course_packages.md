@@ -28,6 +28,8 @@ copyright line, so keep the original attribution footers.
 | --- | --- | --- | --- | --- |
 | 15.401 Finance Theory I | Fall 2008 | 367 pages | 16 | https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/ |
 | 15.402 Finance Theory II | Spring 2003 | 290 pages | 24 | https://ocw.mit.edu/courses/15-402-finance-theory-ii-spring-2003/ |
+| 15.431 Entrepreneurial Finance | Spring 2011 | 160 pages | 8 | https://ocw.mit.edu/courses/15-431-entrepreneurial-finance-spring-2011/ |
+| 15.393 Nuts and Bolts of New Ventures | January IAP 2025 | 376 pages | 16 | https://ocw.mit.edu/courses/15-393-nuts-and-bolts-of-new-ventures-january-iap-2025/ |
 | 15.501 Financial and Managerial Accounting | Spring 2004 | 397 pages | 41 | https://ocw.mit.edu/courses/15-501-introduction-to-financial-and-managerial-accounting-spring-2004/ |
 | 15.040 Game Theory for Managers | Spring 2004 | 439 pages | 15 | https://ocw.mit.edu/courses/15-040-game-theory-for-managers-spring-2004/ |
 | 15.818 Pricing | Spring 2010 | 67 pages | 13 | https://ocw.mit.edu/courses/15-818-pricing-spring-2010/ |

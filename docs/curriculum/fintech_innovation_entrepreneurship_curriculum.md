@@ -414,8 +414,14 @@ Modules: funding stages, angel and seed, venture capital funds, term sheets,
 valuation methods, dilution and cap tables, governance and board seats, and exit
 paths and downside outcomes.
 
-Reading. OpenStax Entrepreneurship chapters 9 and 10. Entrepreneurial finance
-texts and official guides from the annotated list.
+Reading. OpenStax Entrepreneurship chapters 9 and 10. MIT 15.431 Entrepreneurial
+Finance and MIT 15.393 Nuts and Bolts of New Ventures complete packages. MIT 15.431
+New Venture Valuation and the Beginner's Guide to Venture Capital. The recommended
+commercial text is Disciplined Entrepreneurship: Finance for Founders by Bill Aulet
+and Marius Ursache, Wiley 2026, for founder financial literacy, financial models,
+projections and investor readiness. It is not included in this repository because
+it is not openly licensed. Three free chapters are available by email signup from
+the d-eship site. See the annotated reading list for open substitutes.
 
 Assessments: cap table exercise 25 percent, term sheet analysis 25 percent,
 fundraising plan 20 percent, final defense 30 percent.

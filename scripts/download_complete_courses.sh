@@ -9,6 +9,8 @@ mkdir -p "$OUT"
 # Each entry is a course slug from the official MIT OCW download page.
 COURSES=(
   "15-402-finance-theory-ii-spring-2003"
+  "15-431-entrepreneurial-finance-spring-2011"
+  "15-393-nuts-and-bolts-of-new-ventures-january-iap-2025"
   "15-501-introduction-to-financial-and-managerial-accounting-spring-2004"
   "15-040-game-theory-for-managers-spring-2004"
   "15-818-pricing-spring-2010"

@@ -265,8 +265,24 @@ script to fetch them locally.
   4.0. The best free upper level text here. Use its chapters on opportunity
   evaluation, business models, strategic entrepreneurship and innovation for
   ENT 340.
-- MIT 15.431 New Venture Valuation, Antoinette Schoar. Graduate level. Use for
-  the venture capital method, adjusted present value and real options in ENT 410.
+- Disciplined Entrepreneurship: Finance for Founders, Bill Aulet and Marius
+  Ursache, Wiley, 2026, ISBN 978-1-394-36156-4. Recommended commercial text,
+  NOT included in this repository and not openly licensed. Use in ENT 410 and
+  FIN 310 for founder level financial literacy, financial statements, financial
+  models, projections, valuation and investor readiness. Official page:
+  https://www.wiley.com/en-us/disciplined-entrepreneurship-finance-for-founders-a-practical-guide-to-financial-literacy-and-investor-readiness-p-9781394361564
+  Three chapters, chapter 1 on financial literacy, chapter 2 on the cash flow
+  statement and chapter 8 on the DE Financial Canvas, are free from
+  https://www.d-eship.com/books/finance-for-founders/read-free-chapters/ after
+  an email signup. There is no public direct PDF, so nothing was downloaded.
+  The open substitutes below cover the same topics without a paywall.
+- MIT 15.431 Entrepreneurial Finance complete course package. Graduate level.
+  Use for new venture valuation, the venture capital method, adjusted present
+  value and real options in ENT 410.
+- MIT 15.393 Nuts and Bolts of New Ventures complete course package. Use for
+  customer discovery, venture models, legal and people issues, presenting the
+  venture, negotiation and financial projections. This is the closest open
+  substitute to a founder finance and investor readiness course.
 - A Beginner's Guide to Venture Capital, Joseph Hadzima, MIT OCW. Use for fund
   structure, fees, carry and incentives. Pair with the cap table exercise.
 - NBER working paper 13636, The Effect of Venture Capital on Innovation
