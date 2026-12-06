@@ -51,6 +51,20 @@ offline study.
   of blockchain. Sessions 19 and 20 on primary markets, ICOs and venture capital
   connect the technology directly to entrepreneurial finance.
 
+### MIT 15.393 Nuts and Bolts of New Ventures, January IAP 2025
+
+- Instructor: Joseph Hadzima, MIT Sloan
+- YouTube playlist: https://www.youtube.com/playlist?list=PLUl4u3cNGP63EUNfnwrkgO2xxwYxNwRdI
+- OCW course page: https://ocw.mit.edu/courses/15-393-nuts-and-bolts-of-new-ventures-january-iap-2025/
+- License: CC BY-NC-SA
+- Use in: ENT 300, ENT 410, and the founder lab
+- Why it matters: This is the closest free match to a founder finance and
+  investor readiness course. Sessions cover customer discovery, venture models,
+  legal and people issues, presenting the venture, negotiation and financial
+  projections. The full written course package is in
+  `Downloaded_PDFs/OCW_15-393-nuts-and-bolts-of-new-ventures-january-iap-2025/`,
+  with a merged 376 page lecture note PDF. Use the playlist with that package.
+
 ## Individual lectures from the original index
 
 | Video | Link | Use in |
@@ -84,7 +98,8 @@ offline study.
 | During FTE 340 | 15.S08 classes 6 to 12 |
 | Before FTE 350 | 15.S12 sessions 1 to 5 |
 | During FTE 350 | 15.S12 sessions 6 to 14, then 21 to 24 |
-| During ENT 300 | MIT startup lecture, then Stanford scale up lecture |
+| During ENT 300 | MIT startup lecture, then 15.393 sessions 1 to 4 |
+| During ENT 410 | 15.393 session 5 on financial projections, then 15.401 sessions 17 to 20 |
 | During ISL 320 | Standard Chartered Shariah video |
 | During RSK 330 | AIMS risk video and 15.S08 class 9 |
 | During CYB 340 | NIST CSF video |
