@@ -1,13 +1,15 @@
 # FinTech, Innovation and Entrepreneurship Learning Pack
 
-A public, coursework style curriculum for building institution grade financial
-technology, with a focused track for Islamic finance infrastructure.
+A public, founder focused, college style curriculum for building institution
+grade financial technology, with a focused track for Islamic finance
+infrastructure.
 
-This repository is a college style program of study. It adds a three semester
-curriculum, course syllabi, program learning outcomes, assessment rubrics, and an
-annotated reading list built from openly licensed textbooks and official
-standards. An applied lab runs alongside the theory and produces venture
-specific artefacts.
+This repository is a college style program of study with a founder track. It
+adds a three semester curriculum, course syllabi, program learning outcomes,
+assessment rubrics, and an annotated reading list built from openly licensed
+textbooks and official standards. Every course has a founder deliverable. A
+founder lab runs alongside the theory and produces a venture file that ends in
+an investor readiness package and a defended institutional blueprint.
 
 ## Important licensing note
 

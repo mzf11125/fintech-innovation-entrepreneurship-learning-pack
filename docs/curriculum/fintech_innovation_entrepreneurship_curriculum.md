@@ -1,23 +1,29 @@
 # FinTech, Innovation and Entrepreneurship
 
-## A college style curriculum with an institution building track
+## A founder focused college style curriculum with an institution building track
 
 ### Status and scope
 
 This is an independent study curriculum modeled on rigorous college coursework.
-It is not an accredited degree and it does not replace qualified legal,
-regulatory or Shariah advice. It is designed for a founder or early career
-professional who wants the analytical discipline of a degree while building a
-real venture.
+It is founder focused. Analytical discipline is taught in service of building a
+real venture, not as an academic exercise. It is not an accredited degree and
+it does not replace qualified legal, regulatory or Shariah advice.
+
+Every course has a founder deliverable. The deliverables accumulate into one
+venture file, which ends with an investor readiness package and a defended
+institutional blueprint. You should finish the program with both a rigorous
+understanding of the field and a fundable, governable venture case.
 
 The program runs for three semesters of sixteen weeks. Each semester carries
 four courses of three credits, so the full sequence is thirty six credits.
 A non credit four week quantitative bridge is recommended before semester one.
-Plan for twelve to fifteen hours of study per week during each semester.
+Plan for twelve to fifteen hours of study per week, split roughly between
+reading, analysis and building the venture.
 
-An applied lab runs alongside the theoretical coursework and supplies venture
-specific artefacts. Every course has at least one assignment that feeds the
-capstone.
+A founder lab runs alongside the coursework. It is not optional. Each week you
+apply the course material to your own venture, record decisions and evidence in
+a founder log, and bring unresolved questions to a mentor, adviser or customer.
+Every course has at least one assignment that feeds the capstone.
 
 ### Program learning outcomes
 
@@ -40,6 +46,12 @@ On completion a student should be able to:
    owners, evidence and review cadence.
 8. Communicate rigorous analysis in written memos, financial models and oral
    defenses with correct citation and honest limitations.
+9. Build and defend a founder level case for a venture, including customer
+   evidence, a financial model, a cap table, a funding plan and an investor
+   narrative.
+10. Make founder decisions under uncertainty with explicit assumptions, a
+   runway view, a regulatory perimeter review and a clear record of what remains
+   unverified.
 
 ### Program structure
 
@@ -59,6 +71,24 @@ On completion a student should be able to:
 | Semester 3 | ENT 410 | Venture Capital and Entrepreneurial Finance | 3 | FIN 310, ENT 300 |
 | Semester 3 | CAP 490 | Integrated Capstone, Institutional Blueprint | 3 | All preceding courses |
 
+### Founder track milestones
+
+The founder lab turns each semester into a venture gate. A gate is a review of
+evidence, not a celebration of activity. Each gate must be signed off by you and
+reviewed by a mentor, adviser or informed peer before the next semester begins.
+
+| Gate | Timing | Evidence required |
+| --- | --- | --- |
+| Problem gate | End of semester 1 | Customer interviews, segmented market, opportunity brief, financial glossary, management pack and base case model |
+| Perimeter gate | End of semester 1 | Target institutional role, funds and data flow diagram, Shariah governance workflow and a counsel review list |
+| Product gate | End of semester 2 | Fintech product definition, journey map, architecture decision records, threat model and experiment roadmap |
+| Control gate | End of semester 3 | Risk register, governance and RACI map, security profile, incident runbook and recovery test record |
+| Investor gate | End of semester 3 | Cap table, valuation range, pitch deck, data room index, rehearsed investor Q&A and a 36 month model with cases |
+
+The capstone is the synthesis of all five gates. A venture that fails a gate is
+not a failure of the program. It is a finding that must be recorded, explained
+and used to change the next iteration.
+
 ### Assessment framework
 
 Letter grades follow a ten point scale. A is 90 to 100, B is 80 to 89, C is 70
@@ -75,6 +105,13 @@ granted for documented illness or emergency. All submitted work must cite
 primary sources. Generative AI tools may be used for drafting and debugging but
 must be disclosed in a short use note, and the student remains responsible for
 verifying every claim and calculation.
+
+Founder log. Each week you record what you built, what you learned from a
+customer or adviser, which assumption changed, what remains unverified and the
+single next action. Ten percent of each course mark is based on the quality of
+this log. A log written only at the end of term does not count. Founder
+deliverables are assessed on evidence and decision quality, not on optimism or
+the size of the ambition.
 
 Analytical memo rubric:
 
@@ -426,15 +463,19 @@ the d-eship site. See the annotated reading list for open substitutes.
 Assessments: cap table exercise 25 percent, term sheet analysis 25 percent,
 fundraising plan 20 percent, final defense 30 percent.
 
-Deliverable. A financing roadmap with dilution table and investor narrative.
+Deliverable. An investor readiness package: a financing roadmap with dilution
+table, a valuation range with method, a twelve slide pitch deck, a data room
+index, an answers document for the ten hardest investor questions, and a
+rehearsed Q&A. This is the investor gate.
 
-### CAP 490 Integrated Capstone, Institutional Blueprint
+### CAP 490 Founder Capstone, Institutional Blueprint and Investor Pitch
 
 Three credits. Prerequisites all preceding courses.
 
-Description. A sustained research and design project that integrates finance,
-technology, governance, risk and commercial strategy. The output is an
-Institutional Blueprint and a public defense.
+Description. A sustained founder project that integrates finance, technology,
+governance, risk and commercial strategy. The output is an Institutional
+Blueprint, an investor pitch and a public defense before a panel. The founder
+lab artefacts from all three semesters are the primary evidence.
 
 Learning outcomes:
 
@@ -444,19 +485,21 @@ Learning outcomes:
    one coherent plan.
 3. Defend assumptions with evidence and mark what remains unverified.
 4. Produce a board grade artefact set with measurable milestones.
+5. Pitch the venture to an investor style panel and defend the numbers.
 
 Modules: scoping and perimeter, integrated architecture, financial model review,
 governance and risk synthesis, commercial plan, milestone roadmap, written
-report, and oral defense.
+report, investor pitch and oral defense.
 
-Reading. Revisit all core standards and the weekly artefacts from the original
-twelve week plan.
+Reading. Revisit all core standards and the weekly artefacts from the founder
+lab.
 
-Assessments: proposal 15 percent, interim review 15 percent, artefact bundle 40
-percent, written report 15 percent, oral defense 15 percent.
+Assessments: proposal 15 percent, interim gate review 15 percent, artefact
+bundle 35 percent, written report 15 percent, investor pitch and defense 20
+percent.
 
-Deliverable. The capstone bundle in the workbook plus a five thousand word
-report and a thirty minute defense.
+Deliverable. The capstone artefact bundle, a five thousand word report, a twelve
+slide pitch deck and a thirty minute defense that includes investor questions.
 
 ---
 
